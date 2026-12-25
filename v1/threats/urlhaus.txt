@@ -1,3 +1,12 @@
+http://188.56.40.174:58478/.i
+http://46.184.162.45:2048/.i
+http://109.63.118.181:7271/.i
+http://180.190.202.143:37250/bin.sh
+http://105.225.245.153:43987/bin.sh
+https://raw.githubusercontent.com/hafizzeshan/general_store/refs/heads/main/lib/app/data/models/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/merium6/oneinvoice-einvoice-webapi-net8/refs/heads/master/Application/Features/Buyers/Queries/Get/GetAllBuyer/public/fonts/fa-solid-700.ttf
+https://raw.githubusercontent.com/rmezanur521-boop/Blogger-Project/refs/heads/master/wwwroot/lib/bootstrap/public/fonts/fa-solid-700.ttf
+https://www.dropbox.com/scl/fi/05w3j0kw9xnb4rfux0y42/hyperbeam.exe?rlkey=yfp8iv3w0plbbt0ejduyge3kh&st=p4dwxvfb&dl=1
 http://175.43.179.118:59729/i
 http://201.159.91.2:43975/i
 http://222.243.95.50:50292/.i
