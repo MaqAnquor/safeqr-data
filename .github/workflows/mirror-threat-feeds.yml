@@ -18,6 +18,7 @@ permissions:
 jobs:
   mirror:
     runs-on: ubuntu-latest
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - name: Fetch URLhaus recent feed
@@ -30,7 +31,12 @@ jobs:
           fi
           # The key is part of the export URL; curl -f prints only the HTTP
           # status on failure (not the URL), and Actions masks the secret.
-          curl -fsSL --max-time 120 \
+          # The export is ~60 MB and abuse.ch can be slow: allow 15 min per
+          # attempt, abort stalled transfers, and retry dropped connections.
+          curl -fsSL --compressed \
+            --connect-timeout 30 --max-time 900 \
+            --speed-limit 10000 --speed-time 60 \
+            --retry 3 --retry-delay 30 --retry-all-errors \
             "https://urlhaus-api.abuse.ch/v2/files/exports/${URLHAUS_AUTH_KEY}/recent.csv" \
             -o /tmp/urlhaus.csv
           # Convert the CSV export to the one-URL-per-line format clients expect.
