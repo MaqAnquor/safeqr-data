@@ -36,7 +36,7 @@ jobs:
           curl -fsSL --compressed \
             --connect-timeout 30 --max-time 900 \
             --speed-limit 10000 --speed-time 60 \
-            --retry 3 --retry-delay 30 --retry-all-errors \
+            --retry 8 --retry-delay 30 --retry-all-errors \
             "https://urlhaus-api.abuse.ch/v2/files/exports/${URLHAUS_AUTH_KEY}/recent.csv" \
             -o /tmp/urlhaus.csv
           # Convert the CSV export to the one-URL-per-line format clients expect.
